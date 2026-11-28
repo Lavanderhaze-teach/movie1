@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Ticket Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CineBook</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#movies">Movies</a>
+            <a href="#booking">Booking</a>
+        </nav>
+    </header>
+
+    <section class="welcome">
+        <h2>Book Your Favourite Movie</h2>
+        <p>Enjoy your movie experience with CineBook</p>
+        <button>Explore Movies</button>
+    </section>
+
+    <section id="movies">
+        <h2>Available Movies</h2>
+
+        <div class="movie-container">
+
+            <div class="movie-card">
+                <img src="image/baththa.jpeg" alt="Baththa movie poster">
+                <h3>Baththa</h3>
+                <p>Drama | feel good</p>
+                <button onclick="bookMovie('baththa')">Book Now</button>
+            </div>
+
+            <div class="movie-card">
+                <img src="image/Hridayam.jpeg" alt="Hridayam movie poster">
+                <h3>Hridayam</h3>
+                <p>Action | Love</p>
+                <button onclick="bookMovie('Hridayam')">Book Now</button>
+            </div>
+
+            <div class="movie-card">
+                <img src="image/kanmani.jpeg" alt="kanmani movie poster">
+                <h3>Ok Kanmani</h3>
+                <p> Drama | Love</p>
+                <button onclick="bookMovie('Ok kanmani')">Book Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    
+<section id="booking">
+    <h2>Movie Ticket Booking</h2>
+
+    <p id="selectedMovie">Please select a movie</p>
+
+    <label>Select Date:</label>
+    <input type="date" id="bookingDate">
+
+    <br><br>
+
+    <label>Select Show Time:</label>
+    <select id="showTime">
+        <option value="10:00 AM">10:00 AM</option>
+        <option value="1:30 PM">1:30 PM</option>
+        <option value="6:00 PM">6:00 PM</option>
+        <option value="9:30 PM">9:30 PM</option>
+    </select>
+
+    <label>Number of Tickets:</label>
+    <select id="ticketCount" onchange="calculatePrice()">
+        <option value="1">1 Ticket</option>
+        <option value="2">2 Tickets</option>
+        <option value="3">3 Tickets</option>
+        <option value="4">4 Tickets</option>
+        <option value="5">5 Tickets</option>
+    </select>
+
+    <h3>Ticket Price: ₹150</h3>
+
+    <h3 id="totalPrice">Total: ₹150</h3>
+
+    <br>
+
+    <button onclick="bookTickets()">Book Tickets</button>
+</section>
+
+
+    <footer>
+        <p>Movie Ticket Booking Website</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
+

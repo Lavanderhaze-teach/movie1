@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineBook - Seat Booking</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="seat.css">
+</head>
+<body>
+
+    <header>
+        <h1>CineBook</h1>
+        <nav>
+            <a href="index.html">Home</a>
+        </nav>
+    </header>
+
+    <section class="seat-booking-page">
+
+        <h2>Book Your Seats</h2>
+
+        <h3 id="movieName">Movie</h3>
+
+        <label>Select Date:</label>
+        <input type="date" id="bookingDate">
+
+        <br><br>
+
+        <label>Select Show Time:</label>
+        <select id="showTime">
+            <option>10:00 AM</option>
+            <option>1:30 PM</option>
+            <option>6:00 PM</option>
+            <option>9:30 PM</option>
+        </select>
+
+        <h3 class="screen">SCREEN</h3>
+
+        <div id="seatContainer"></div>
+
+        <div class="seat-legend">
+            <span>🟩 Available</span>
+            <span>🟪 Selected</span>
+            <span>🟥 Booked</span>
+        </div>
+
+        <p id="selectedSeats">Selected Seats: None</p>
+
+        <p id="ticketCount">Tickets Selected: 0</p>
+
+        <h3 id="totalPrice">Total: ₹0</h3>
+
+        <button onclick="confirmBooking()">Confirm Booking</button>
+
+    </section>
+
+    <script src="seats.js"></script>
+
+    <title>Seat Booking</title>
+    <link rel="stylesheet" href="seats.css">
+<body>
+
+    <h1>Select Your Seats</h1>
+
+    <button onclick="goBack()">Back to Home</button>
+    
+
+    <script src="seats.js"></script>
+
+
+
+</body>
+</html>

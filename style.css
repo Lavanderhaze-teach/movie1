@@ -1,0 +1,209 @@
+
+/* Basic settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url("Netflex.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+}
+/* Navigation bar */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1c1828;
+    padding: 20px 40px;
+}
+
+header h1 {
+    color: #b388ff;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #b388ff;
+}
+
+.welcome {
+    text-align: center;
+    padding: 100px 20px;
+
+    background: linear-gradient(
+        rgba(10, 5, 20, 0.75),
+        rgba(10, 5, 20, 0.85)
+    );
+}
+
+
+.welcome h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    color: #cccccc;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+button {
+    background-color: #8b5cf6;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #6d28d9;
+}
+
+/* Movie section */
+#movies {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#movies h2 {
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+.movie-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Movie cards */
+.movie-card {
+    background-color: #211b31;
+    width: 250px;
+    padding: 30px 20px;
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 15px #6d28d9;
+}
+
+.movie-card h3 {
+    margin-bottom: 12px;
+    color: #c4a4ff;
+}
+
+.movie-card p {
+    color: #cccccc;
+    margin-bottom: 20px;
+}
+
+/* Booking section */
+#booking {
+    text-align: center;
+    background-color: #1c1828;
+    padding: 50px 20px;
+}
+
+#booking h2 {
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #aaaaaa;
+}
+
+.movie-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+/* Cinema screen */
+
+
+/* Seat layout */
+#seatContainer {
+    display: grid;
+    grid-template-columns: repeat(8, 40px);
+    gap: 12px;
+    justify-content: center;
+    margin: 30px auto;
+}
+
+/* Individual seats */
+.seat {
+    width: 35px;
+    height: 35px;
+    background: #444;
+    border: none;
+    border-radius: 8px 8px 4px 4px;
+    cursor: pointer;
+}
+
+/* Selected seats */
+.seat.selected {
+    background: #8b5cf6;
+}
+
+/* Booked seats */
+.seat.booked {
+    background: #e74c3c;
+    cursor: not-allowed;
+}
+
+.seat:hover:not(.booked) {
+    transform: scale(1.1);
+}
+
+.seat-legend {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px;
+    flex-wrap: wrap;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.legend-box {
+    width: 18px;
+    height: 18px;
+    border-radius: 4px;
+}
+
+@media (max-width: 480px) {
+    #seatContainer {
+        grid-template-columns: repeat(8, 28px);
+        gap: 6px;
+    }
+
+    .seat {
+        width: 27px;
+        height: 27px;
+    }
+}

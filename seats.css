@@ -1,0 +1,90 @@
+
+.seat-booking-page {
+    text-align: center;
+    padding: 40px 20px;
+    min-height: 100vh;
+    background: rgba(15, 10, 25, 0.94);
+}
+
+.seat-booking-page h2 {
+    color: #c4a4ff;
+    margin-bottom: 20px;
+}
+
+.seat-booking-page h3 {
+    margin: 20px;
+}
+
+.seat-booking-page input,
+.seat-booking-page select {
+    padding: 10px;
+    border-radius: 8px;
+    margin: 10px;
+}
+
+.screen {
+    width: 75%;
+    max-width: 600px;
+    margin: 35px auto;
+    padding: 12px;
+    background: white;
+    color: black;
+    border-radius: 50% 50% 5px 5px;
+    box-shadow: 0 0 20px white;
+}
+
+#seatContainer {
+    display: grid;
+    grid-template-columns: repeat(8, 40px);
+    gap: 12px;
+    justify-content: center;
+    margin: 30px auto;
+}
+
+.seat {
+    width: 35px;
+    height: 35px;
+    background: #555;
+    border: none;
+    border-radius: 8px 8px 4px 4px;
+    cursor: pointer;
+}
+
+.seat.selected {
+    background: #9b59f6;
+}
+
+.seat.booked {
+    background: #e74c3c;
+    cursor: not-allowed;
+}
+
+.seat:hover:not(.booked) {
+    transform: scale(1.1);
+}
+
+.seat-legend {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 20px;
+}
+
+#selectedSeats,
+#ticketCount,
+#totalPrice {
+    margin: 15px;
+}
+
+@media (max-width: 480px) {
+    #seatContainer {
+        grid-template-columns: repeat(8, 28px);
+        gap: 6px;
+    }
+
+    .seat {
+        width: 27px;
+        height: 27px;
+    }
+}
